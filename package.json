@@ -1,0 +1,12 @@
+{
+  "name": "backend-intern-assignment",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev": "npm run dev:backend",
+    "db:up": "docker compose up -d",
+    "db:push": "npm exec --prefix backend prisma db push"
+  }
+}
